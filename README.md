@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Thomas 
+# Thomas Paul
 
 > GRC Consultant | AI security Engineer | Penetration Tester
 
