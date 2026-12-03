@@ -7,7 +7,7 @@
 > GRC Consultant | AI security Engineer | Penetration Tester
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=archfoxzz"><img src="https://www.gitskins.com/api/section/hero?username=archfoxzz&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148190069%3Fu%3D9417f862997769e09df2dde5cbe97a2cf72a49ff%26v%3D4" alt="archfoxzz hero visual" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=archfoxzz"><img src="https://www.gitskins.com/api/section/hero?username=archfoxzz&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148190069%3Fu%3D9417f862997769e09df2dde5cbe97a2cf72a49ff%26v%3D4" alt="archfoxzz hero visual" /></a>
 </p>
 
 </div>
@@ -32,7 +32,7 @@
 ## Signals
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=archfoxzz&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148190069%3Fu%3D9417f862997769e09df2dde5cbe97a2cf72a49ff%26v%3D4" alt="archfoxzz stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=archfoxzz&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148190069%3Fu%3D9417f862997769e09df2dde5cbe97a2cf72a49ff%26v%3D4" alt="archfoxzz stats visual" />
 </p>
 
 <p><code>23 contributions</code> · <code>1 day streak</code></p>
@@ -40,13 +40,13 @@
 ## The shipping calendar
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=archfoxzz&theme=satan" alt="archfoxzz contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=archfoxzz&theme=neon" alt="archfoxzz contribution activity" />
 </p>
 
 ## Work with me
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=archfoxzz&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148190069%3Fu%3D9417f862997769e09df2dde5cbe97a2cf72a49ff%26v%3D4" alt="archfoxzz social visual" />
+  <img src="https://www.gitskins.com/api/section/social?username=archfoxzz&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148190069%3Fu%3D9417f862997769e09df2dde5cbe97a2cf72a49ff%26v%3D4" alt="archfoxzz social visual" />
 </p>
 
 <a href="https://github.com/archfoxzz">GitHub</a>
