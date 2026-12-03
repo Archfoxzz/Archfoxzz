@@ -1,10 +1,10 @@
-## Ship · learn · repeat
+## Build · Audit · Secure
 
 <div align="center">
 
 # Thomas 
 
-> GRC Consultant|AI security Engineer|Penetration Tester
+> GRC Consultant | AI security Engineer | Penetration Tester
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=archfoxzz"><img src="https://www.gitskins.com/api/section/hero?username=archfoxzz&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148190069%3Fu%3D9417f862997769e09df2dde5cbe97a2cf72a49ff%26v%3D4" alt="archfoxzz hero visual" /></a>
